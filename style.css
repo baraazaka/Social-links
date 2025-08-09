@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.continer{
+    background-color: black;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+.row{
+    background-color: hsl(0, 0%, 12%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    gap: 15px;
+    text-align: center;
+    padding: 20px;
+         border-radius: 5px;
+
+}
+p{
+    color: white;
+    font-weight: bold;
+}
+
+.photo img{
+    width: 30%;
+    border-radius: 50%;
+}
+.name{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.name .location{
+    color:hsl(75, 94%, 57%);
+    font-size: 7px;
+}
+.nameWoman{
+    font-size: 12px;
+}
+.list{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+
+.list li{
+    background-color:  hsl(0, 0%, 20%);
+  
+    justify-content: center;
+    align-items: center;
+     display: flex;
+     padding: 7px;
+     border-radius: 5px;
+     
+     
+}
+.description {
+    font-size: 8px;
+    color: rgb(184, 187, 189);
+}
+.list ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 200%;
+    
+}
+.list ul a{
+    text-decoration: none;
+    color: white;
+    font-size: 8px;
+        font-weight: bold;
+
+   
+   
+}
